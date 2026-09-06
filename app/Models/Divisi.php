@@ -9,4 +9,8 @@ class Divisi extends Model
 {
     use HasFactory;
     protected $fillable = ['kode','nama'];
+
+    public function pegawais(){
+        return $this->hasMany(Pegawai::class);
+    }
 }
